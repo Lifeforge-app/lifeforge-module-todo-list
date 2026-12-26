@@ -45,7 +45,7 @@ export default async function getEvents({
         description: entry.notes,
         location: '',
         location_coords: { lat: 0, lon: 0 },
-        reference_link: `/todo-list?entry=${entry.id}`,
+        reference_link: `/todo_list?entry=${entry.id}`,
         is_strikethrough: entry.done
       }
     ]

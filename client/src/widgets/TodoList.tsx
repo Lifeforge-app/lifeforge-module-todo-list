@@ -44,7 +44,7 @@ function TodoListContent() {
                 tProps: { item: t('items.task') },
                 children: 'new',
                 onClick: () => {
-                  navigate('/todo-list#new')
+                  navigate('/todo_list#new')
                 }
               }}
               icon="tabler:calendar-smile"
@@ -69,7 +69,7 @@ export default function TodoList() {
           icon="tabler:chevron-right"
           mr="sm"
           p="sm"
-          to="/todo-list"
+          to="/todo_list"
           variant="plain"
         />
       }
