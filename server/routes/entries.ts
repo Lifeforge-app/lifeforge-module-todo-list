@@ -79,6 +79,7 @@ function mapEntry(body: z.infer<typeof entryInputDto>) {
 export const getStatusCounter = forge
   .query({
     description: 'Get todo counts by status',
+    lockExempt: true,
     output: {
       OK: z.object({
         all: z.number(),
@@ -127,6 +128,7 @@ export const getById = forge
 export const list = forge
   .query({
     description: 'Get todos with filters',
+    lockExempt: true,
     input: {
       query: z.object({
         list: z.string().optional(),
@@ -237,6 +239,7 @@ export const remove = forge
 export const toggleEntry = forge
   .mutation({
     description: 'Toggle todo completion status',
+    lockExempt: true,
     input: {
       query: z.object({
         id: forge.existsIn(z.string(), todoEntries)

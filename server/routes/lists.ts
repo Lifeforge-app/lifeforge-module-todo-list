@@ -24,6 +24,7 @@ const listInputDto = z.object({
 export const list = forge
   .query({
     description: 'Get all todo lists',
+    lockExempt: true,
     output: {
       OK: z.array(listAggregateDto)
     }

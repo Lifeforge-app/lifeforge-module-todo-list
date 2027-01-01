@@ -22,6 +22,7 @@ const priorityInputDto = z.object({
 export const list = forge
   .query({
     description: 'Get all todo priorities',
+    lockExempt: true,
     output: {
       OK: z.array(priorityAggregateDto)
     }

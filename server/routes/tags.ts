@@ -20,6 +20,7 @@ const tagInputDto = z.object({
 export const list = forge
   .query({
     description: 'Get all todo tags',
+    lockExempt: true,
     output: {
       OK: z.array(tagAggregateDto)
     }
